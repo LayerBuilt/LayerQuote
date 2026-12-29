@@ -1,0 +1,44 @@
+LAYERBUILT SHOP 2026.12.28n: printer upkeep, staff PINs, sliced file numbers, barcodes and labels, gift cards, plus everything in 28m
+
+1. In the Shop you use now: All tools > Back up now. Check the file is in Files.
+2. On GitHub, open your Shop repository. Tap Add file > Upload files.
+3. Upload every file in this folder except this one, next to your current index.html. Replace the old ones.
+   Leave manifest.webmanifest and any other files alone.
+4. Tap Commit changes and wait about two minutes.
+5. Close and reopen the Shop on your iPhone and iPad. Home should say 28n. If not, close and open it once more.
+6. Update both devices before you keep working.
+7. Run All tools > App check. Everything about the files should say Good.
+
+CHANGED SINCE 27i OR LATER: index.html, studio.js, cad.js, cad-starters.jpg, cad-starters2.jpg, scan.js (NEW, needed for scanning), LICENSES.txt, sw.js
+If you never uploaded 27i, upload everything.
+
+DON'T EDIT index.html BY HAND
+It is locked: the browser only runs the exact code that shipped. One changed letter in the code and the app will not start.
+
+STAFF PINS
+Settings > Staff. Write down the recovery code: without it or your PIN, the only way back in is clearing the app and restoring a backup.
+PINs keep people on the right screens. They do not scramble what is stored on the iPad, so use a device passcode too.
+
+USE IT FROM THE HOME SCREEN
+In Safari, open the site, tap Share, then Add to Home Screen. Always open it from that icon.
+In a normal Safari tab, the phone can erase the shop's data after about a week without use.
+The Home Screen copy starts empty. If you already have data in the tab, back up there and restore it here.
+
+WHAT PEOPLE CAN SEE
+The page and its code are public if the repository or site is public. Your customers, prices, quotes and keys are not in these files.
+Keep the data repository for sync PRIVATE, and never upload a backup file to the public one.
+
+GIVE THE SHOP ITS OWN ADDRESS
+Every site on yourname.github.io shares one storage area, so a bug in a game there could reach customer data and the sync token.
+Best: a custom web address for the Shop, or a separate GitHub account that hosts only the Shop.
+MOVING ADDRESS STARTS EMPTY: back up first, then restore the backup at the new address before you use it.
+
+SYNC TOKEN
+Use a fine-grained token that can reach only the private data repository, with Contents read and write and an end date.
+
+FREE AI HELPERS (OPTIONAL)
+CAD > Describe it > Free AI helpers. Get a free key from Google or OpenRouter and paste it there, on each device.
+Never put a key in these files or anywhere on GitHub. Don't turn on billing for the Google key.
+Leave out customer names and private photos: free plans may use what you send to train their AI.
+
+Keep LICENSES.txt with the app. The engine's license asks for it.
